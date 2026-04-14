@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "759151430660",
+    "project_id": "safetyapp-cdb32",
+    "storage_bucket": "safetyapp-cdb32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:759151430660:android:5b405d74f6b3459a99b951",
+        "android_client_info": {
+          "package_name": "com.aniket.safety_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDq6viPY3SMys129zit2BBWwLF39Vd48Mw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
